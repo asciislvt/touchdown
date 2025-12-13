@@ -1,0 +1,29 @@
+{
+	"identifier": "Level_0",
+	"uniqueIdentifer": "893ac200-d380-11f0-ba8d-998fae6302de",
+	"x": 8,
+	"y": -40,
+	"width": 272,
+	"height": 488,
+	"bgColor": "#000000",
+	"neighbourLevels": [],
+	"customFields" : {},
+	"layers": [
+		"Background.png"
+	],
+	"entities": {
+		"Player": [
+			{
+				"id": "Player",
+				"iid": "a1841340-d380-11f0-ba8d-db70e0a3ed9d",
+				"layer": "Entities",
+				"x": 128,
+				"y": 456,
+				"width": 8,
+				"height": 8,
+				"color": 12470831,
+				"customFields" : {}
+			}
+		]
+	}
+}
